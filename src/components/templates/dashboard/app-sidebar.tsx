@@ -1,9 +1,9 @@
 "use client"
 
+import { RoughNotation, RoughNotationGroup } from "react-rough-notation";
 import {
   ChartNoAxesColumn,
   ChevronsUpDown,
-  LayoutDashboard,
   Megaphone,
   Package,
   ShoppingCart,
@@ -11,7 +11,6 @@ import {
   Users,
   Logs
 } from "lucide-react"
-
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import {
   DropdownMenu,
@@ -84,7 +83,9 @@ export default function AppSidebar({ active }: { active: string }) {
           <span className="flex size-8 shrink-0 items-center justify-center rounded-base border-2 border-border bg-main text-main-foreground">
             <Logs className="size-4" />
           </span>
-          <span>LogLive</span>
+          <RoughNotation type="box" show={true}>
+            <span>LogLive</span>
+          </RoughNotation>
         </a>
       </SidebarHeader>
 
